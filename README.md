@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة adafruit_circuitpython_typing للغة APL
 
 مكتبة circuitpython_typing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `circuitpython_typing`.
